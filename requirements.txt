@@ -1,0 +1,5 @@
+fastapi==0.115.12
+anyio==4.16.0
+uvicorn==0.34.2
+websockets==15.0.1
+pyserial==3.5
